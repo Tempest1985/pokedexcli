@@ -1,3 +1,3 @@
-module github.com/Tempest1985/pokedexcli
+module github.com/bootdotdev/pokedexcli
 
 go 1.25.6
